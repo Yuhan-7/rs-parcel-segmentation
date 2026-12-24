@@ -30,7 +30,7 @@ analysis/        错例可视化
 | 成员 2 | 多尺度：CAFA-ASPP | `members/2_aspp/` | cafa_aspp.py（模块实现），train_cafa_aspp.py（把基线的 ASPP 换成 CAFA-ASPP），README_CAFA_ASPP.md | `--aspp cafa`（直接使用 cafa_aspp.py） |
 | 成员 3 | 损失：Lovász、加权交叉熵 | `members/3_loss/` | lovasz_loss.py（手写 Lovász-Softmax），train_lovasz.py，train_weighted_ce.py，run_seed6_pair.py（同种子配对对照），compare_three_losses.py、analyze_full_validation.py（结果对比与全验证集分析） | `--loss lovasz` |
 | 成员 4 | 边界：边界加权、辅助边界头、距离图损失 | `members/4_boundary/` | train_B1.py（边界加权，B-1 配置），train_aux_h1.py（辅助边界头 H1），train_h2.py（距离图损失 H2） | `--boundary-weight` `--boundary-width` |
-| 成员 5 | 统一基线、HRNet 骨干、合并实验 | `baseline/` `paddlex/` `hrnet/` `merge/` `analysis/` `data/` | train.py，train_hrnet.py，train_ext.py，ensemble6.py，predict_test.py | `--tta` `--scales`，集成 |
+| 组长（本人） | 统一基线、HRNet 骨干、合并实验 | `baseline/` `paddlex/` `hrnet/` `merge/` `analysis/` `data/` | train.py，train_hrnet.py，train_ext.py，ensemble6.py，predict_test.py | `--tta` `--scales`，集成 |
 
 各成员的实验过程和结论见各自的实训报告。
 
